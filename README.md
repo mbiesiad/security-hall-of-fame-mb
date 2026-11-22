@@ -60,7 +60,8 @@
 - VoucherCart https://vouchercart.com/security-hall-of-fame
 - BankID https://bankid.no/.well-known/hall-of-fame.html
 - Kinde https://docs.kinde.com/trust-center/security/security-wall-of-fame/
-- SonarSource https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317 
+- SonarSource https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317
+- Grayback security platform (HOF + https://app.grayback.es/ranking + Certificado Oficial de Reconocimiento e Impacto VDP / Official VDP Recognition and Impact Certificate)
 
 # Hall of Thanks (Acknowledgements / Kudos)
 - Zooniverse https://blog.zooniverse.org/2022/12/20/fixed-cross-site-scripting-vulnerability-on-hosted-media-domains/
@@ -87,7 +88,6 @@
 - TP-Link https://www.tp-link.com/us/press/security-advisory/ (+ Letter of Appreciation)
 - TeamViewer https://www.teamviewer.com/en/resources/trust-center/security-bulletins/ (Certificate of Appreciation)
 - SiteGround https://eu.siteground.com/viewtos/responsible_disclosure_policy (Honor Roll)
-- Grayback security platform (+ https://app.grayback.es/ranking + Certificado Oficial de Reconocimiento e Impacto VDP / Official VDP Recognition and Impact Certificate)
 
 # Hall of Honors
 - Philips (2025 HOH) https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html
