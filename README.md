@@ -268,7 +268,7 @@ Dedicated repo: [here.](https://github.com/mbiesiad/docker-image-disclosures)
 - SMSEagle
 - Thales
 - Bayer
-- Holopin
+- Holopin (+ Hackerman Pegasaurus badge)
 - Microsoft
 - Meta Security
 - ASSA ABLOY
