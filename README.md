@@ -89,6 +89,7 @@
 - TeamViewer https://www.teamviewer.com/en/resources/trust-center/security-bulletins/ (Certificate of Appreciation)
 - SiteGround https://eu.siteground.com/viewtos/responsible_disclosure_policy (Honor Roll)
 - Leiden University - Security Operations Centre / Universiteit Leiden - SOC (Appreciation Letter)
+- Holopin https://www.holopin.io (+ Hackerman Pegasaurus badge)
 
 # Hall of Honors
 - Philips (2025 HOH) https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html
@@ -268,7 +269,6 @@ Dedicated repo: [here.](https://github.com/mbiesiad/docker-image-disclosures)
 - SMSEagle
 - Thales
 - Bayer
-- Holopin (+ Hackerman Pegasaurus badge)
 - Microsoft
 - Meta Security
 - ASSA ABLOY
