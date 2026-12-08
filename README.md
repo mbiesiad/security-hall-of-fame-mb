@@ -280,6 +280,7 @@ Dedicated repo: [here.](https://github.com/mbiesiad/docker-image-disclosures)
 - Insomnia
 - CERT TU Dresden
 - GEANT CERT (Gigabit European Academic Network)
+- Vattenfall 
 
 and maaaaaaaaaaaaany more!
 
