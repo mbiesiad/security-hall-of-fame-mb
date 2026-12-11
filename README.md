@@ -155,6 +155,8 @@ Vulnerability Research - **the public known** CVEs I found.
 - CVE-2025-67172
 - CVE-2025-67173
 - CVE-2025-67174
+- CVE-2025-71337
+  - GHSA-x39m-3393-3qp4 - FlowiseAI
 - CVE-2026-1468
 - CVE-2026-23841
   - GHSA-v877-x568-4v5v - Movary
@@ -168,8 +170,6 @@ Vulnerability Research - **the public known** CVEs I found.
 - CVE-2026-29859 - aaPanel
 - CVE-2026-27949
   - GHSA-8rvg-7w43-p2w2 - Plane platform
-- CVE-2025-71337
-  - GHSA-x39m-3393-3qp4 - FlowiseAI
 - GHSA-6c37-r62q-7xf4 - freeCodeCamp
 - GHSA-mv6w-52pf-9qhf - Novu
 - GHSA-g78w-95q9-v739 - OpenOLAT
