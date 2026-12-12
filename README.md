@@ -62,6 +62,7 @@
 - Kinde https://docs.kinde.com/trust-center/security/security-wall-of-fame/
 - SonarSource https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317
 - Grayback security platform (HOF + https://app.grayback.es/ranking + Certificado Oficial de Reconocimiento e Impacto VDP / Official VDP Recognition and Impact Certificate)
+- CVE Hall of Fame (Cybereinforce Threat Enforcement) https://cybereinforce.com/community/cve-hall-of-fame 
 
 # Hall of Thanks (Acknowledgements / Kudos)
 - Zooniverse https://blog.zooniverse.org/2022/12/20/fixed-cross-site-scripting-vulnerability-on-hosted-media-domains/
