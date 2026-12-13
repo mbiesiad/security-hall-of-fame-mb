@@ -158,6 +158,8 @@ Vulnerability Research - **the public known** CVEs I found.
 - CVE-2025-67174
 - CVE-2025-71337
   - GHSA-x39m-3393-3qp4 - FlowiseAI
+- CVE-2025-71328
+  - GHSA-fjh6-8679-9pch - FlowiseAI
 - CVE-2026-1468
 - CVE-2026-23841
   - GHSA-v877-x568-4v5v - Movary
@@ -175,7 +177,6 @@ Vulnerability Research - **the public known** CVEs I found.
 - GHSA-mv6w-52pf-9qhf - Novu
 - GHSA-g78w-95q9-v739 - OpenOLAT
 - GHSA-w8vm-jx29-52fr - Novu
-- GHSA-fjh6-8679-9pch - FlowiseAI
 - GHSA-x7rp-qj2h-ghgw - FlowiseAI
 - GHSA-23rx-gprm-2hrh - WBCE CMS
 - GHSA-2cqj-rq4j-8835 - Trigger.dev
