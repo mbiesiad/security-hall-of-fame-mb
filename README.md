@@ -175,12 +175,13 @@ Vulnerability Research - **the public known** CVEs I found.
 - CVE-2026-29859 - aaPanel
 - CVE-2026-27949
   - GHSA-8rvg-7w43-p2w2 - Plane platform
+- CVE-2026-114093
+  - GHSA-2cqj-rq4j-8835 - Trigger.dev
 - GHSA-6c37-r62q-7xf4 - freeCodeCamp
 - GHSA-mv6w-52pf-9qhf - Novu
 - GHSA-g78w-95q9-v739 - OpenOLAT
 - GHSA-w8vm-jx29-52fr - Novu
 - GHSA-23rx-gprm-2hrh - WBCE CMS
-- GHSA-2cqj-rq4j-8835 - Trigger.dev
 
 Dedicated repo: [here.](https://github.com/mbiesiad/vulnerability-research)
 
